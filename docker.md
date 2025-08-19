@@ -266,3 +266,8 @@ Docker exec -it test filename.tx
 
  
 Note : to run a raw image -it( interactive terminal)  must be used in the command and to run service image -d (detach) must be used in the command
+
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+                                                         container file system
+
