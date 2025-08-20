@@ -250,7 +250,7 @@ The command is used to view the bridge and network id of the bridge
 
 Docker network inspect bridge | grep -i subnet
 The above command is used to check the subnet from where ip address will assigned to the containers 
-
+9
 Ping 172.17.0.0
 The ping command is used to check packets if are being received.
 
@@ -270,4 +270,11 @@ Note : to run a raw image -it( interactive terminal)  must be used in the comman
 -------------------------------------------------------------------------------------------------------------------------------------------------
 
                                                          container file system
+
+* So docker images are created as a series of read only layers. these layers are stacked together using union filesystem (UNIONFS).
+* so when a container is created, docker creates a new writable layer on top of the read only layer. All the changes made to the container are written in the writable layer. 
+* So ovelay is a unionfilesystem. in genera overlay is a default storage driver in docker. 
+
+overley > lower layer read only 
+overlay2 > upper layer writable. 
 
